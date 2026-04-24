@@ -1,0 +1,56 @@
+.task-list__filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  font-family: var(--govuk-font);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 16px;
+  border: 2px solid var(--govuk-grey-2);
+  background: var(--govuk-white);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.filter-btn:hover {
+  border-color: var(--govuk-black);
+}
+
+.filter-btn--active {
+  border-color: var(--govuk-blue);
+  background: #e8f0fe;
+  color: var(--govuk-blue-dark);
+}
+
+.filter-btn__count {
+  background: var(--govuk-grey-3);
+  color: var(--govuk-grey-1);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.filter-btn--active .filter-btn__count {
+  background: var(--govuk-blue);
+  color: var(--govuk-white);
+}
+
+.task-list__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filter-btn__count--loading {
+  min-width: 24px;
+  background: var(--govuk-grey-2);
+  color: transparent;
+}

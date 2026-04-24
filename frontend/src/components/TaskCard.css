@@ -1,0 +1,85 @@
+.task-card {
+  background: var(--govuk-white);
+  padding: 20px;
+  border-left: 4px solid var(--govuk-grey-2);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.15s;
+}
+
+.task-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.task-card--pending {
+  border-left-color: var(--govuk-grey-1);
+}
+
+.task-card--in_progress {
+  border-left-color: var(--govuk-blue);
+}
+
+.task-card--completed {
+  border-left-color: var(--govuk-green);
+}
+
+.task-card--overdue {
+  border-left-color: var(--govuk-red);
+}
+
+.task-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.task-card__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--govuk-black);
+}
+
+.task-card--completed .task-card__title {
+  text-decoration: line-through;
+  color: var(--govuk-grey-1);
+}
+
+.task-card__description {
+  color: var(--govuk-grey-1);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.task-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+  color: var(--govuk-grey-1);
+  margin-bottom: 12px;
+}
+
+.task-card__completed {
+  color: var(--govuk-green);
+  font-weight: 700;
+}
+
+.task-card__due--overdue {
+  color: var(--govuk-red);
+  font-weight: 700;
+}
+
+.task-card__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.task-card__action-slot {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.task-card__action-button {
+  width: 100%;
+}
